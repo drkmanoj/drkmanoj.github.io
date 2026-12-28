@@ -1,26 +1,25 @@
-# Dr. K. Manoj — Academic Portfolio Website
+# Dr. K. Manoj — International Academic Portfolio
 
-A responsive, multi-page static website for GitHub Pages.
+A premium editorial-style, responsive multi-page academic website built with plain HTML, CSS and JavaScript for GitHub Pages.
 
 ## Pages
 - `index.html` — Home
 - `about.html` — Academic profile
 - `research.html` — Research interests and ODAT-R
 - `publications.html` — Selected publications
-- `teaching.html` — Teaching and academic activities
-- `contact.html` — Academic links and contact information
+- `teaching.html` — Teaching and supervision
+- `contact.html` — Academic links and affiliation
 
-## Deploy to GitHub Pages
-1. Upload all files and folders in this package to the root of `drkmanoj.github.io`.
-2. In the repository, open **Settings → Pages**.
-3. Select **Deploy from a branch**, branch `main`, folder `/ (root)`, then Save.
-4. Visit https://drkmanoj.github.io after the deployment completes.
+## Publish
+Upload the contents of this folder to the root of `drkmanoj.github.io`, commit to `main`, then enable **Settings → Pages → Deploy from a branch → main → /(root)**.
 
-## Before publishing
-- Verify all publication metadata (authors, venue, DOI, volume, issue and pages).
-- Add verified Google Scholar, Scopus, Web of Science and ResearchGate profile URLs if desired.
-- Add an official public email address if you want one displayed.
-- Add a profile photograph only if you wish; the current design uses an abstract CSS illustration.
-- Check the university affiliation and all biographical details for current accuracy.
+Website: https://drkmanoj.github.io
 
-No build step or framework is required. The site uses plain HTML, CSS and JavaScript.
+## Personalise before public release
+- Replace the initials-only portrait panel with a professional photograph if desired. The current design intentionally does not invent a photograph.
+- Verify publication titles and add complete author lists, journal/book details, DOI and publisher links.
+- Add verified Google Scholar, Scopus, Web of Science and ResearchGate profile URLs.
+- Add an official public university email address if you want it displayed.
+- Confirm the current institutional designation and affiliation details.
+
+No framework, package installation or build process is required. Google Fonts are loaded online; system serif/sans fallbacks are included.
