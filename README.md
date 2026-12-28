@@ -23,3 +23,7 @@ Website: https://drkmanoj.github.io
 - Confirm the current institutional designation and affiliation details.
 
 No framework, package installation or build process is required. Google Fonts are loaded online; system serif/sans fallbacks are included.
+
+
+### Profile photograph
+The home-page portrait is stored at `assets/images/dr-k-manoj.webp`. Keep this file and its path when uploading the website to GitHub Pages.
